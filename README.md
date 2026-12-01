@@ -2,7 +2,7 @@
 
 This repository contains the source code of my personal portfolio website, hosted on GitHub Pages and pointed to my custom domain.
 
-A static portfolio website for Arumugam Maharaja — experienced Python and Go backend developer with cloud & AI focus.
+A static portfolio website for Arumugam Maharaja — Lead Engineer for GenAI platforms, IT management, AI FinOps, and cloud engineering.
 
 ## 📁 Project Structure
 

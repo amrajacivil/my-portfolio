@@ -202,7 +202,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const typingElement = document.querySelector('.typing-text');
 
   if (typingElement) {
-    const texts = ['Lead Engineer', 'LLM Engineer', 'GCP Cloud Architect', 'AI Enthusiast', 'OSS Contributor'];
+    const texts = ['GenAI Platform Lead', 'Lead Engineer', 'AI FinOps', 'IT Management', 'GCP Cloud Architect', 'OSS Contributor'];
     let textIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
